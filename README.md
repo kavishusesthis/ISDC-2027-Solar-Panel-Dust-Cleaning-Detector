@@ -39,7 +39,7 @@ $$\text{Cleaned \%} = \frac{\text{dusty\_before\_px} - \text{dusty\_after\_px}}{
 ## Project Structure
 
 ```text
-final project openCV/
+ISDC-2027-Solar-Panel-Dust-Cleaning-Detector/
 ├── input/
 │   ├── before/              # Before images (e.g., before_1.jpg ...) or video
 │   └── after/               # After images (e.g., after_1.jpg ...) or video
@@ -70,10 +70,9 @@ final project openCV/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/kavishusesthis/ISDC-dust-perc.-detector.git
-cd ISDC-dust-perc.-detector
+git clone https://github.com/kavishusesthis/ISDC-2027-Solar-Panel-Dust-Cleaning-Detector.git
+cd ISDC-2027-Solar-Panel-Dust-Cleaning-Detector
 ```
-*(If your repo clone places the project inside a subfolder such as `final project openCV`, `cd` into the folder containing `requirements.txt` and `src/`.)*
 
 ### 2. Create & Activate a Virtual Environment
 
