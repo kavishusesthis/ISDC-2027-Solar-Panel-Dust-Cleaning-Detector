@@ -1,0 +1,8 @@
+{
+  "pool_used": "reliable",
+  "pairs_used": 35,
+  "median_cleaned_pct": 38.33,
+  "all_numeric_median_cleaned_pct": 21.12,
+  "consensus_cleaned_area_pct": 27.6,
+  "background_after_frame": "after_211.jpg"
+}

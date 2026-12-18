@@ -1,0 +1,220 @@
+pair,before,after,reliable,reason,cleaned_pct,dust_before_pct,dust_after_pct,new_dust_pct,green_px,red_px,blue_px,yellow_px,total_px,pixel_sum_ok,before_conf,after_conf,before_blur,after_blur,grid_align_score,alignment_mode
+1,before_1.jpg,after_1.jpg,True,ok,36.8,84.8,53.6,2.9,98215,146006,35426,8353,288000,True,0.742,0.808,11.76,94.88,0.496,four_corners
+10,before_10.jpg,after_10.jpg,False,gridlines_misaligned,41.97,84.47,49.02,1.14,105384,137898,41449,3269,288000,True,0.723,0.78,11.81,150.78,0.214,four_corners
+100,before_100.jpg,after_100.jpg,False,high_new_dust,No net cleaning,69.71,76.91,18.62,32904,167851,33607,53638,288000,True,0.804,0.717,44.88,29.36,0.524,four_corners
+101,before_101.jpg,after_101.jpg,False,high_new_dust,No net cleaning,75.66,75.77,13.7,39140,178772,30639,39449,288000,True,0.832,0.715,47.31,10.33,0.552,four_corners
+102,before_102.jpg,after_102.jpg,False,high_new_dust,7.59,85.87,79.36,8.87,44316,202989,15139,25556,288000,True,0.791,0.734,64.08,17.6,0.452,four_corners
+103,before_103.jpg,after_103.jpg,False,too_blurry;high_new_dust,No net cleaning,54.72,74.12,34.31,42935,114660,31597,98808,288000,True,0.8,0.736,54.26,5.2,0.292,four_corners_rot270
+104,before_104.jpg,after_104.jpg,False,high_new_dust,No net cleaning,58.55,72.1,24.56,31687,136929,48664,70720,288000,True,0.801,0.701,78.82,10.51,0.576,four_corners
+105,before_105.jpg,after_105.jpg,False,too_blurry;high_new_dust,No net cleaning,53.66,69.12,33.01,50519,104010,38413,95058,288000,True,0.79,0.733,52.67,7.3,0.328,four_corners_rot270
+106,before_106.jpg,after_106.jpg,False,high_new_dust,No net cleaning,58.32,65.76,28.99,62073,105878,36550,83499,288000,True,0.806,0.707,34.02,11.77,0.49,four_corners_rot180
+107,before_107.jpg,after_107.jpg,False,gridlines_misaligned;high_new_dust,No net cleaning,63.86,70.46,19.49,37135,146796,47933,56136,288000,True,0.815,0.748,35.62,11.47,0.349,four_corners
+108,before_108.jpg,after_108.jpg,False,high_new_dust,No net cleaning,62.92,76.01,24.49,32843,148372,36261,70524,288000,True,0.81,0.738,69.45,8.17,0.556,four_corners
+109,before_109.jpg,after_109.jpg,False,too_blurry;gridlines_misaligned,85.93,70.01,9.85,4.53,186298,15323,73330,13049,288000,True,0.736,0.648,143.48,1.92,0.033,four_corners_rot270
+11,before_11.jpg,after_11.jpg,False,high_new_dust,30.97,86.49,59.71,9.6,104789,144311,11257,27643,288000,True,0.745,0.775,28.81,101.41,0.494,four_corners_rot180
+110,before_110.jpg,after_110.jpg,False,too_blurry;high_new_dust,No net cleaning,56.87,73.08,26.74,30307,133465,47229,76999,288000,True,0.81,0.681,106.15,5.21,0.316,four_corners
+111,before_111.jpg,after_111.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned,68.89,65.86,20.49,3.65,141186,48487,87811,10516,288000,True,0.779,0.529,19.54,3.8,0.099,four_corners
+112,before_112.jpg,after_112.jpg,False,gridlines_misaligned;high_new_dust,No net cleaning,59.19,71.64,32.68,58262,112193,23416,94129,288000,True,0.75,0.656,29.64,9.46,0.415,four_corners_rot180
+113,before_113.jpg,after_113.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,62.67,68.08,29.72,70040,110461,21902,85597,288000,True,0.751,0.725,90.25,4.4,0.178,four_corners_rot180
+114,before_114.jpg,after_114.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,2.82,67.8,65.89,24.78,76878,118400,21346,71376,288000,True,0.716,0.684,49.25,4.56,0.196,four_corners_rot270
+115,before_115.jpg,after_115.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,21.53,62.62,49.14,25.95,113550,66784,32938,74728,288000,True,0.772,0.662,35.81,3.54,0.136,four_corners_rot180
+116,before_116.jpg,after_116.jpg,False,too_blurry;uncertain_corners;high_new_dust,No net cleaning,62.11,63.3,16.17,43165,135721,62531,46583,288000,True,0.784,0.528,53.97,7.51,0.288,four_corners
+117,before_117.jpg,after_117.jpg,False,too_blurry;uncertain_corners;high_new_dust,10.6,59.42,53.12,19.26,73600,97522,61413,55465,288000,True,0.744,0.558,37.91,4.39,0.311,four_corners_rot270
+118,before_118.jpg,after_118.jpg,False,too_blurry;high_new_dust,No net cleaning,49.12,70.96,31.28,27189,114287,56434,90090,288000,True,0.776,0.684,77.52,6.35,0.423,four_corners
+119,before_119.jpg,after_119.jpg,False,too_blurry;high_new_dust,No net cleaning,49.69,82.22,37.6,14597,128505,36612,108286,288000,True,0.796,0.733,79.6,7.55,0.387,four_corners
+12,before_12.jpg,after_12.jpg,True,ok,45.1,84.98,46.65,2.56,117744,126985,35891,7380,288000,True,0.732,0.734,10.3,95.32,0.319,four_corners
+120,before_120.jpg,after_120.jpg,False,high_new_dust,No net cleaning,50.54,56.33,30.44,71002,74556,54761,87681,288000,True,0.824,0.766,84.4,22.77,0.57,four_corners_rot180
+121,before_121.jpg,after_121.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,54.71,68.23,25.21,33664,123898,57842,72596,288000,True,0.754,0.729,7.63,24.7,0.188,four_corners
+122,before_122.jpg,after_122.jpg,True,ok,34.72,88.32,57.65,2.3,94938,159423,27019,6620,288000,True,0.78,0.771,10.87,33.85,0.377,four_corners
+123,before_123.jpg,after_123.jpg,True,ok,20.38,87.29,69.5,4.66,64650,186748,23193,13409,288000,True,0.772,0.791,11.68,27.7,0.375,four_corners
+124,before_124.jpg,after_124.jpg,False,too_blurry;high_new_dust,11.41,87.63,77.64,5.32,44105,208276,20303,15316,288000,True,0.735,0.787,4.12,9.11,0.261,four_corners
+125,before_125.jpg,after_125.jpg,False,too_blurry,19.87,88.08,70.57,3.87,61549,192114,23200,11137,288000,True,0.782,0.791,7.68,29.19,0.269,four_corners
+126,before_126.jpg,after_126.jpg,True,ok,47.22,88.32,46.62,0.29,120926,133441,32811,822,288000,True,0.792,0.812,9.46,107.43,0.407,four_corners
+127,before_127.jpg,after_127.jpg,False,high_new_dust,20.22,83.42,66.55,6.39,66993,173269,29329,18409,288000,True,0.726,0.801,8.99,64.32,0.386,four_corners
+128,before_128.jpg,after_128.jpg,True,ok,30.64,87.7,60.83,3.08,86246,166318,26566,8870,288000,True,0.789,0.808,9.7,75.67,0.393,four_corners
+129,before_129.jpg,after_129.jpg,True,ok,28.21,88.3,63.39,4.0,83236,171065,22193,11506,288000,True,0.788,0.809,19.35,24.1,0.338,four_corners
+13,before_13.jpg,after_13.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned;high_new_dust,36.18,78.04,49.8,5.56,97309,127435,47253,16003,288000,True,0.577,0.696,2.05,98.62,0.01,four_corners
+130,before_130.jpg,after_130.jpg,False,high_new_dust,16.54,71.98,60.08,11.12,66316,140988,48665,32031,288000,True,0.793,0.778,18.55,21.67,0.376,four_corners
+131,before_131.jpg,after_131.jpg,False,high_new_dust,No net cleaning,56.86,72.57,26.72,31690,132056,47299,76955,288000,True,0.804,0.781,47.18,46.82,0.549,four_corners
+132,before_132.jpg,after_132.jpg,False,high_new_dust,13.72,83.68,72.2,8.76,58292,182709,21763,25236,288000,True,0.804,0.802,17.45,33.83,0.502,four_corners
+133,before_133.jpg,after_133.jpg,False,too_blurry,35.9,86.63,55.53,1.74,94589,154912,33479,5020,288000,True,0.785,0.778,6.16,17.61,0.294,four_corners
+134,before_134.jpg,after_134.jpg,True,ok,38.33,87.03,53.67,1.57,100596,150052,32823,4529,288000,True,0.78,0.784,9.19,45.54,0.355,four_corners
+135,before_135.jpg,after_135.jpg,False,high_new_dust,16.09,78.81,66.13,7.63,58495,168486,39038,21981,288000,True,0.687,0.769,19.22,8.57,0.4,four_corners
+136,before_136.jpg,after_136.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,36.92,87.72,55.33,11.26,125698,126940,2947,32415,288000,True,0.651,0.779,3.31,82.29,0.077,four_corners_rot180
+137,before_137.jpg,after_137.jpg,False,too_blurry,35.93,88.39,56.63,2.12,97560,156989,27338,6113,288000,True,0.668,0.768,5.25,77.48,0.348,four_corners
+138,before_138.jpg,after_138.jpg,False,uncertain_corners,67.54,86.85,28.19,2.73,176792,73333,30009,7866,288000,True,0.75,0.596,37.91,12.7,0.344,four_corners
+139,before_139.jpg,after_139.jpg,False,high_new_dust,3.25,85.4,82.62,8.3,31907,214048,18143,23902,288000,True,0.767,0.773,20.94,54.56,0.452,four_corners
+14,before_14.jpg,after_14.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned,41.45,80.58,47.18,0.8,98487,133596,53626,2291,288000,True,0.557,0.774,2.0,68.86,0.031,four_corners
+140,before_140.jpg,after_140.jpg,False,high_new_dust,12.85,87.29,76.08,6.28,50384,201009,18518,18089,288000,True,0.753,0.751,32.26,57.41,0.509,four_corners
+141,before_141.jpg,after_141.jpg,True,ok,34.28,86.9,57.11,2.77,93783,156500,29731,7986,288000,True,0.752,0.757,14.26,47.08,0.337,four_corners
+142,before_142.jpg,after_142.jpg,False,high_new_dust,23.67,81.46,62.18,6.75,74999,159619,33928,19454,288000,True,0.706,0.78,32.39,54.04,0.479,four_corners
+143,before_143.jpg,after_143.jpg,False,uncertain_corners,40.95,89.16,52.65,4.08,116884,139897,19482,11737,288000,True,0.734,0.579,41.95,43.41,0.45,four_corners
+144,before_144.jpg,after_144.jpg,True,ok,35.77,76.89,49.39,3.78,90080,131371,55673,10876,288000,True,0.797,0.769,19.98,84.53,0.456,four_corners
+145,before_145.jpg,after_145.jpg,False,high_new_dust,19.77,64.29,51.58,8.93,62332,122821,77118,25729,288000,True,0.792,0.731,35.45,65.03,0.568,four_corners
+146,before_146.jpg,after_146.jpg,False,high_new_dust,No net cleaning,65.3,70.16,17.09,35216,152856,50720,49208,288000,True,0.784,0.741,39.14,73.05,0.612,four_corners
+147,before_147.jpg,after_147.jpg,False,high_new_dust,23.89,76.1,57.92,8.09,75673,143491,45530,23306,288000,True,0.689,0.759,54.14,70.88,0.659,four_corners
+148,before_148.jpg,after_148.jpg,False,high_new_dust,No net cleaning,43.76,51.29,19.65,34909,91125,105380,56586,288000,True,0.745,0.74,27.87,85.49,0.471,four_corners
+149,before_149.jpg,after_149.jpg,True,ok,41.43,87.6,51.3,1.08,107639,144643,32607,3111,288000,True,0.78,0.772,36.67,54.79,0.542,four_corners
+15,before_15.jpg,after_15.jpg,False,high_new_dust,No net cleaning,64.67,66.67,17.22,43831,142410,52154,49605,288000,True,0.798,0.792,60.58,63.32,0.545,four_corners
+150,before_150.jpg,after_150.jpg,True,ok,43.66,87.85,49.49,2.0,116252,136769,29205,5774,288000,True,0.738,0.778,9.67,75.04,0.277,four_corners
+151,before_151.jpg,after_151.jpg,True,ok,43.07,87.98,50.09,4.2,121228,132167,22518,12087,288000,True,0.777,0.78,22.44,105.8,0.329,four_corners
+152,before_152.jpg,after_152.jpg,False,high_new_dust,16.92,87.65,72.83,6.41,61167,191275,17092,18466,288000,True,0.766,0.804,24.4,35.59,0.4,four_corners
+153,before_153.jpg,after_153.jpg,True,ok,41.07,87.68,51.67,1.54,108135,144377,31050,4438,288000,True,0.79,0.742,27.43,105.46,0.516,four_corners
+154,before_154.jpg,after_154.jpg,False,high_new_dust,9.64,63.78,57.63,13.84,57577,126118,64445,39860,288000,True,0.765,0.81,68.87,109.85,0.625,four_corners
+155,before_155.jpg,after_155.jpg,False,high_new_dust,9.49,80.75,73.09,8.75,47276,185286,30233,25205,288000,True,0.771,0.734,73.0,39.87,0.54,four_corners
+156,before_156.jpg,after_156.jpg,True,ok,27.05,85.29,62.21,2.76,74388,171240,34435,7937,288000,True,0.767,0.778,67.4,58.45,0.589,four_corners
+157,before_157.jpg,after_157.jpg,False,high_new_dust,28.57,82.74,59.1,6.22,85985,152293,31802,17920,288000,True,0.759,0.734,68.23,51.6,0.593,four_corners
+158,before_158.jpg,after_158.jpg,False,high_new_dust,No net cleaning,49.35,60.48,22.11,31613,110501,82206,63680,288000,True,0.798,0.765,84.59,49.29,0.635,four_corners
+159,before_159.jpg,after_159.jpg,False,high_new_dust,No net cleaning,35.76,44.17,26.16,51136,51867,109643,75354,288000,True,0.783,0.648,27.38,56.8,0.31,four_corners
+16,before_16.jpg,after_16.jpg,False,high_new_dust,13.76,61.19,52.77,15.22,68099,108125,67932,43844,288000,True,0.805,0.769,55.14,72.07,0.48,four_corners
+160,before_160.jpg,after_160.jpg,False,too_blurry;high_new_dust,6.27,62.05,58.16,13.26,49400,129290,71113,38197,288000,True,0.74,0.747,61.44,6.87,0.35,four_corners
+161,before_161.jpg,after_161.jpg,False,high_new_dust,No net cleaning,56.4,74.34,27.71,28123,134310,45774,79793,288000,True,0.769,0.779,45.31,46.39,0.395,four_corners
+162,before_162.jpg,after_162.jpg,False,high_new_dust,No net cleaning,39.46,78.01,44.11,16007,97636,47321,127036,288000,True,0.779,0.75,37.16,59.26,0.432,four_corners
+163,before_163.jpg,after_163.jpg,False,high_new_dust,28.49,85.1,60.86,12.83,106781,138320,5945,36954,288000,True,0.756,0.739,46.17,42.95,0.639,four_corners_rot180
+164,before_164.jpg,after_164.jpg,False,high_new_dust,11.36,63.84,56.59,14.8,63491,120358,61538,42613,288000,True,0.736,0.792,61.1,98.88,0.645,four_corners
+165,before_165.jpg,after_165.jpg,False,high_new_dust,23.2,83.6,64.21,5.59,71971,168804,31117,16108,288000,True,0.743,0.76,43.25,23.21,0.491,four_corners
+166,before_166.jpg,after_166.jpg,True,ok,39.52,86.78,52.48,1.25,102357,147559,34490,3594,288000,True,0.762,0.787,46.48,43.52,0.591,four_corners
+167,before_167.jpg,after_167.jpg,False,high_new_dust,22.75,86.83,67.07,5.91,73899,176161,20925,17015,288000,True,0.76,0.758,31.57,9.1,0.462,four_corners
+168,before_168.jpg,after_168.jpg,False,uncertain_corners;high_new_dust,47.47,86.52,45.45,9.19,144759,104423,12348,26470,288000,True,0.748,0.772,79.34,21.74,0.501,four_corners_rot180
+169,before_169.jpg,after_169.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned;high_new_dust,3.1,78.98,76.52,20.81,67007,160446,602,59945,288000,True,0.632,0.714,404.23,6.22,0.236,four_corners_rot180
+17,before_17.jpg,after_17.jpg,False,too_blurry;high_new_dust,8.99,85.5,77.82,9.05,48190,198060,15695,26055,288000,True,0.777,0.695,7.03,25.52,0.311,four_corners
+170,before_170.jpg,after_170.jpg,False,uncertain_corners;high_new_dust,7.57,77.2,71.36,20.58,76085,146240,6412,59263,288000,True,0.753,0.724,138.52,82.39,0.384,four_corners_rot180
+171,before_171.jpg,after_171.jpg,False,high_new_dust,10.65,83.67,74.76,8.31,49589,191379,23099,23933,288000,True,0.781,0.77,114.6,9.1,0.433,four_corners
+172,before_172.jpg,after_172.jpg,False,uncertain_corners;high_new_dust,39.86,80.05,48.14,13.53,130868,99669,18495,38968,288000,True,0.749,0.727,159.65,100.79,0.665,four_corners_rot180
+173,before_173.jpg,after_173.jpg,False,too_blurry;high_new_dust,1.02,78.88,78.08,16.09,48661,178514,14480,46345,288000,True,0.709,0.614,76.54,5.49,0.318,four_corners_rot270
+174,before_174.jpg,after_174.jpg,False,high_new_dust,13.5,84.81,73.36,13.55,71997,172247,4725,39031,288000,True,0.865,0.736,64.29,24.99,0.616,four_corners_rot180
+175,before_175.jpg,after_175.jpg,False,high_new_dust,0.44,80.32,79.97,11.42,33887,197428,23809,32876,288000,True,0.798,0.749,56.95,12.61,0.466,four_corners
+176,before_176.jpg,after_176.jpg,False,too_blurry;high_new_dust,No net cleaning,56.52,70.99,31.19,48146,114634,35400,89820,288000,True,0.814,0.722,112.34,6.61,0.266,four_corners_rot270
+177,before_177.jpg,after_177.jpg,False,high_new_dust,25.51,81.41,60.64,6.24,77771,156681,35576,17972,288000,True,0.781,0.618,149.9,15.87,0.508,four_corners
+178,before_178.jpg,after_178.jpg,True,ok,43.7,85.14,47.93,0.68,109120,136072,40840,1968,288000,True,0.763,0.776,43.25,70.5,0.625,four_corners
+179,before_179.jpg,after_179.jpg,False,high_new_dust,16.66,81.46,67.89,8.3,62978,171629,29497,23896,288000,True,0.649,0.796,37.99,11.97,0.423,four_corners
+18,before_18.jpg,after_18.jpg,False,too_blurry;high_new_dust,No net cleaning,76.66,81.72,16.39,32663,188129,19997,47211,288000,True,0.768,0.674,6.64,33.87,0.263,four_corners
+180,before_180.jpg,after_180.jpg,True,ok,40.07,83.95,50.31,2.01,102661,139102,40450,5787,288000,True,0.729,0.821,12.9,20.45,0.265,four_corners
+181,before_181.jpg,after_181.jpg,False,uncertain_corners;high_new_dust,14.54,68.94,58.92,12.2,63998,134542,54320,35140,288000,True,0.562,0.798,44.29,10.16,0.44,four_corners
+182,before_182.jpg,after_182.jpg,False,uncertain_corners,30.03,81.4,56.96,4.85,84372,150060,39592,13976,288000,True,0.625,0.747,53.22,29.83,0.481,four_corners
+183,before_183.jpg,after_183.jpg,False,uncertain_corners,49.37,83.28,42.17,0.56,120016,119831,46542,1611,288000,True,0.736,0.773,44.17,147.9,0.462,four_corners
+184,before_184.jpg,after_184.jpg,False,uncertain_corners;high_new_dust,No net cleaning,51.1,75.4,33.12,25380,121784,45464,95372,288000,True,0.563,0.783,36.06,11.78,0.575,four_corners
+185,before_185.jpg,after_185.jpg,True,ok,36.11,86.59,55.32,3.35,99702,149673,28980,9645,288000,True,0.728,0.805,35.05,20.32,0.415,four_corners
+186,before_186.jpg,after_186.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,17.12,86.08,71.34,11.26,74885,173016,7660,32439,288000,True,0.665,0.803,10.99,6.37,0.304,four_corners_rot180
+187,before_187.jpg,after_187.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,62.09,68.73,23.4,48284,130542,41782,67392,288000,True,0.624,0.765,40.88,5.73,0.208,four_corners_rot270
+188,before_188.jpg,after_188.jpg,False,too_blurry;high_new_dust,5.43,85.12,80.5,9.15,39656,205502,16503,26339,288000,True,0.625,0.786,12.25,5.83,0.441,four_corners
+189,before_189.jpg,after_189.jpg,True,ok,30.15,88.18,61.59,3.05,85359,168588,25268,8785,288000,True,0.726,0.644,13.14,8.54,0.291,four_corners
+19,before_19.jpg,after_19.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,72.48,74.0,13.87,35565,173171,39313,39951,288000,True,0.732,0.803,3.88,69.48,0.137,four_corners
+190,before_190.jpg,after_190.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,9.79,75.06,67.71,15.26,65115,151059,27868,43958,288000,True,0.735,0.754,31.91,5.59,0.194,four_corners_rot270
+191,before_191.jpg,after_191.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,47.8,66.61,37.89,54948,82716,41213,109123,288000,True,0.829,0.667,29.5,3.92,0.216,four_corners_rot180
+192,before_192.jpg,after_192.jpg,False,high_new_dust,8.1,61.69,56.69,13.24,52519,125138,72222,38121,288000,True,0.8,0.8,34.6,31.29,0.505,four_corners
+193,before_193.jpg,after_193.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,57.3,78.38,28.85,22396,142637,39871,83096,288000,True,0.796,0.774,50.0,4.95,0.24,four_corners
+194,before_194.jpg,after_194.jpg,False,too_blurry;high_new_dust,No net cleaning,64.02,73.69,21.53,34170,150213,41607,62010,288000,True,0.815,0.752,117.44,7.19,0.378,four_corners
+195,before_195.jpg,after_195.jpg,False,high_new_dust,10.41,67.71,60.67,23.53,88057,106950,25227,67766,288000,True,0.82,0.734,98.57,18.23,0.315,four_corners_rot90
+196,before_196.jpg,after_196.jpg,False,high_new_dust,7.18,57.17,53.06,14.84,54550,110093,80627,42730,288000,True,0.824,0.771,166.03,38.36,0.465,four_corners
+197,before_197.jpg,after_197.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,7.16,74.02,68.71,21.73,77843,135321,12260,62576,288000,True,0.831,0.684,247.14,3.07,0.082,four_corners_rot180
+198,before_198.jpg,after_198.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,3.47,72.71,70.19,22.72,72683,136712,13184,65421,288000,True,0.84,0.794,249.4,4.88,0.172,four_corners_rot180
+199,before_199.jpg,after_199.jpg,False,too_blurry;uncertain_corners;high_new_dust,14.33,75.45,64.64,11.56,64414,152888,37414,33284,288000,True,0.647,0.788,335.05,7.59,0.254,four_corners
+2,before_2.jpg,after_2.jpg,True,ok,38.23,79.74,49.25,2.72,95634,134021,50512,7833,288000,True,0.755,0.799,12.73,86.65,0.398,four_corners
+20,before_20.jpg,after_20.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned;high_new_dust,No net cleaning,61.66,84.4,32.62,28475,149104,16461,93960,288000,True,0.508,0.672,1.98,10.42,0.05,four_corners_rot270
+200,before_200.jpg,after_200.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,74.22,80.46,18.43,35114,178644,21174,53068,288000,True,0.656,0.767,376.07,6.0,0.221,four_corners_rot90
+201,before_201.jpg,after_201.jpg,False,high_new_dust,No net cleaning,59.24,80.69,36.77,44138,126478,11484,105900,288000,True,0.642,0.803,354.68,24.89,0.418,four_corners_rot180
+202,before_202.jpg,after_202.jpg,False,high_new_dust,8.16,84.84,77.92,11.56,53239,191107,10362,33292,288000,True,0.653,0.806,181.26,39.3,0.461,four_corners
+203,before_203.jpg,after_203.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,70.24,81.11,21.39,30307,171996,24082,61615,288000,True,0.75,0.769,156.47,5.59,0.247,four_corners
+204,before_204.jpg,after_204.jpg,False,too_blurry;high_new_dust,No net cleaning,77.63,78.29,13.61,37312,186255,25227,39206,288000,True,0.758,0.777,175.66,6.58,0.305,four_corners
+205,before_205.jpg,after_205.jpg,False,high_new_dust,0.5,74.02,73.65,16.02,47183,165987,28703,46127,288000,True,0.657,0.754,501.3,9.92,0.357,four_corners
+206,before_206.jpg,after_206.jpg,False,uncertain_corners;high_new_dust,No net cleaning,74.26,80.39,16.33,29380,184501,27099,47020,288000,True,0.589,0.773,304.99,21.11,0.436,four_corners
+207,before_207.jpg,after_207.jpg,True,ok,38.83,76.43,46.75,2.51,92691,127426,60668,7215,288000,True,0.64,0.753,240.41,59.84,0.464,four_corners
+208,before_208.jpg,after_208.jpg,True,ok,35.61,65.36,42.09,4.02,78616,109616,88178,11590,288000,True,0.741,0.78,182.8,31.5,0.518,four_corners
+209,before_209.jpg,after_209.jpg,True,ok,37.36,69.22,43.36,1.49,78779,120581,84342,4298,288000,True,0.756,0.798,169.85,29.87,0.603,four_corners
+21,before_21.jpg,after_21.jpg,False,too_blurry;high_new_dust,11.7,84.32,74.45,12.64,64835,178019,8737,36409,288000,True,0.759,0.642,5.4,48.5,0.332,four_corners_rot270
+210,before_210.jpg,after_210.jpg,False,high_new_dust,12.08,57.66,50.69,12.31,55519,110531,86489,35461,288000,True,0.76,0.699,179.37,65.53,0.628,four_corners
+211,before_211.jpg,after_211.jpg,True,ok,31.21,73.9,50.83,3.84,77492,135338,64108,11062,288000,True,0.701,0.769,244.45,144.14,0.624,four_corners
+212,before_212.jpg,after_212.jpg,False,uncertain_corners;high_new_dust,No net cleaning,49.53,49.95,15.05,42115,100533,102020,43332,288000,True,0.579,0.767,151.77,141.55,0.77,four_corners
+213,before_213.jpg,after_213.jpg,False,high_new_dust,No net cleaning,45.1,54.26,19.05,28474,101407,103266,54853,288000,True,0.703,0.755,183.24,71.08,0.687,four_corners
+214,before_214.jpg,after_214.jpg,False,high_new_dust,24.73,62.58,47.1,5.32,59878,120348,92460,15314,288000,True,0.694,0.791,181.25,87.39,0.614,four_corners
+215,before_215.jpg,after_215.jpg,True,ok,44.78,78.85,43.55,0.68,103632,123470,58951,1947,288000,True,0.706,0.783,62.97,93.87,0.45,four_corners
+216,before_216.jpg,after_216.jpg,True,ok,59.8,81.99,32.96,0.44,142484,93657,50590,1269,288000,True,0.753,0.772,91.17,119.01,0.704,four_corners
+217,before_217.jpg,after_217.jpg,True,ok,39.75,74.34,44.79,3.29,94562,119532,64441,9465,288000,True,0.732,0.767,167.56,42.48,0.621,four_corners
+218,before_218.jpg,after_218.jpg,True,ok,48.0,71.87,37.38,3.02,108039,98954,72319,8688,288000,True,0.728,0.759,38.36,58.23,0.476,four_corners
+219,before_219.jpg,after_219.jpg,False,high_new_dust,7.8,82.34,75.92,8.6,43253,193892,26100,24755,288000,True,0.745,0.799,30.46,27.1,0.494,four_corners
+22,before_22.jpg,after_22.jpg,False,high_new_dust,21.75,82.77,64.76,6.77,71363,167018,30114,19505,288000,True,0.767,0.807,24.65,30.62,0.41,four_corners
+23,before_23.jpg,after_23.jpg,False,too_blurry;high_new_dust,14.77,85.1,72.53,5.74,52746,192338,26379,16537,288000,True,0.796,0.73,6.95,39.61,0.27,four_corners
+24,before_24.jpg,after_24.jpg,True,ok,30.47,85.1,59.17,3.93,86015,159080,31575,11330,288000,True,0.799,0.746,12.53,72.83,0.34,four_corners
+25,before_25.jpg,after_25.jpg,False,too_blurry;gridlines_misaligned,31.82,84.43,57.57,3.94,88708,154452,33500,11340,288000,True,0.752,0.751,7.34,56.88,0.19,four_corners
+26,before_26.jpg,after_26.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,9.24,84.91,77.07,8.52,47119,197433,18918,24530,288000,True,0.706,0.673,3.01,46.54,0.05,four_corners
+27,before_27.jpg,after_27.jpg,False,too_blurry,35.36,85.4,55.2,3.59,97311,148653,31707,10329,288000,True,0.802,0.761,7.13,65.43,0.285,four_corners
+28,before_28.jpg,after_28.jpg,False,high_new_dust,2.74,81.1,78.88,10.82,37573,196001,23263,31163,288000,True,0.785,0.782,60.03,33.95,0.471,four_corners
+29,before_29.jpg,after_29.jpg,False,high_new_dust,No net cleaning,29.91,77.0,53.68,18989,67160,47264,154587,288000,True,0.686,0.799,14.38,51.86,0.367,four_corners_rot270
+3,before_3.jpg,after_3.jpg,True,ok,37.2,82.98,52.11,1.55,93389,145601,44537,4473,288000,True,0.796,0.824,21.2,123.23,0.279,four_corners
+30,before_30.jpg,after_30.jpg,False,high_new_dust,20.78,69.36,54.94,8.27,65332,134415,64432,23821,288000,True,0.824,0.798,28.2,66.05,0.253,four_corners
+31,before_31.jpg,after_31.jpg,False,high_new_dust,29.47,69.55,49.06,6.19,76861,123449,69857,17833,288000,True,0.818,0.785,29.63,53.96,0.259,four_corners
+32,before_32.jpg,after_32.jpg,False,high_new_dust,21.12,78.87,62.21,6.22,65894,161242,42949,17915,288000,True,0.799,0.768,10.26,67.83,0.332,four_corners
+33,before_33.jpg,after_33.jpg,False,high_new_dust,No net cleaning,40.64,61.15,31.43,31473,85583,80415,90529,288000,True,0.804,0.754,32.67,54.39,0.322,four_corners
+34,before_34.jpg,after_34.jpg,False,high_new_dust,No net cleaning,45.54,76.25,39.18,24392,106777,43998,112833,288000,True,0.793,0.787,43.99,25.3,0.447,four_corners
+35,before_35.jpg,after_35.jpg,False,high_new_dust,1.33,57.99,57.22,18.78,56311,110706,66896,54087,288000,True,0.808,0.764,49.12,50.44,0.447,four_corners
+36,before_36.jpg,after_36.jpg,False,high_new_dust,12.5,62.73,54.89,12.13,57503,123147,72426,34924,288000,True,0.694,0.725,67.55,31.04,0.477,four_corners
+37,before_37.jpg,after_37.jpg,False,high_new_dust,No net cleaning,55.54,56.79,28.56,78670,81284,45781,82265,288000,True,0.735,0.801,32.58,64.99,0.565,four_corners_rot270
+38,before_38.jpg,after_38.jpg,False,high_new_dust,No net cleaning,55.85,65.53,22.48,36862,123994,62412,64732,288000,True,0.763,0.731,64.53,16.97,0.47,four_corners
+39,before_39.jpg,after_39.jpg,False,high_new_dust,No net cleaning,57.05,73.52,30.39,40102,124196,36173,87529,288000,True,0.703,0.792,75.46,24.35,0.541,four_corners_rot270
+4,before_4.jpg,after_4.jpg,True,ok,46.59,83.94,44.83,1.66,117438,124320,41448,4794,288000,True,0.785,0.825,20.79,133.5,0.457,four_corners
+40,before_40.jpg,after_40.jpg,False,high_new_dust,No net cleaning,61.35,62.0,17.26,47857,128840,61592,49711,288000,True,0.745,0.793,57.76,99.47,0.47,four_corners
+41,before_41.jpg,after_41.jpg,False,high_new_dust,No net cleaning,50.9,66.08,29.28,40573,106007,57105,84315,288000,True,0.798,0.802,118.52,28.55,0.531,four_corners
+42,before_42.jpg,after_42.jpg,False,after_panel_not_found:no_blue_panel_region,N/A,,,0.0,0,0,0,0,0,False,0.769,0.0,0.0,0.0,0.0,none
+43,before_43.jpg,after_43.jpg,False,uncertain_corners;high_new_dust,6.86,59.41,55.33,12.19,46839,124257,81805,35099,288000,True,0.777,0.543,13.37,60.83,0.567,four_corners
+44,before_44.jpg,after_44.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,1.13,58.83,58.16,15.84,47546,121877,72949,45628,288000,True,0.729,0.684,6.17,133.97,0.244,four_corners
+45,before_45.jpg,after_45.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,37.99,51.24,25.94,36531,72888,103884,74697,288000,True,0.822,0.753,3.59,114.51,0.131,four_corners
+46,before_46.jpg,after_46.jpg,False,uncertain_corners;high_new_dust,No net cleaning,45.96,64.88,31.86,37255,95109,63889,91747,288000,True,0.528,0.753,15.77,84.24,0.345,four_corners
+47,before_47.jpg,after_47.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,4.9,60.38,57.42,16.99,57461,116438,65157,48944,288000,True,0.829,0.795,3.29,84.37,0.086,four_corners
+48,before_48.jpg,after_48.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,26.41,68.58,50.47,7.19,72866,124643,69778,20713,288000,True,0.823,0.791,7.76,83.08,0.199,four_corners
+49,before_49.jpg,after_49.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,4.86,64.18,61.06,16.51,56532,128299,55611,47558,288000,True,0.608,0.768,3.18,127.75,0.091,four_corners
+5,before_5.jpg,after_5.jpg,True,ok,53.27,87.13,40.72,1.3,137406,113517,33331,3746,288000,True,0.742,0.82,28.36,94.45,0.466,four_corners
+50,before_50.jpg,after_50.jpg,False,high_new_dust,No net cleaning,46.79,57.58,24.94,40752,94000,81421,71827,288000,True,0.836,0.77,17.57,99.52,0.335,four_corners
+51,before_51.jpg,after_51.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,19.23,68.17,55.06,7.82,60276,136063,69150,22511,288000,True,0.821,0.791,2.73,88.67,0.042,four_corners
+52,before_52.jpg,after_52.jpg,False,high_new_dust,4.84,54.5,51.86,28.85,90682,66292,47947,83079,288000,True,0.814,0.789,38.92,144.73,0.413,four_corners_rot180
+53,before_53.jpg,after_53.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,14.17,58.34,50.07,10.16,53068,114948,90721,29263,288000,True,0.827,0.798,4.45,160.33,0.105,four_corners
+54,before_54.jpg,after_54.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,26.66,62.61,44.26,23946,52846,83733,127475,288000,True,0.706,0.781,2.11,50.82,0.05,four_corners
+55,before_55.jpg,after_55.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,52.46,68.79,29.55,38057,113023,51816,85104,288000,True,0.77,0.791,7.21,65.17,0.215,four_corners
+56,before_56.jpg,after_56.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,27.82,72.96,51.1,17178,62944,60698,147180,288000,True,0.833,0.79,5.67,63.44,0.234,four_corners
+57,before_57.jpg,after_57.jpg,False,high_new_dust,No net cleaning,42.5,80.96,44.7,17950,104439,36878,128733,288000,True,0.822,0.742,98.44,21.91,0.603,four_corners
+58,before_58.jpg,after_58.jpg,False,high_new_dust,No net cleaning,47.57,59.17,25.92,41252,95763,76326,74659,288000,True,0.815,0.779,42.68,81.39,0.477,four_corners
+59,before_59.jpg,after_59.jpg,False,high_new_dust,No net cleaning,48.92,53.53,19.33,42381,98506,91448,55665,288000,True,0.812,0.779,71.02,74.08,0.613,four_corners
+6,before_6.jpg,after_6.jpg,False,gridlines_misaligned;high_new_dust,26.08,80.36,59.41,7.14,80913,150525,36000,20562,288000,True,0.741,0.787,43.1,37.49,0.279,four_corners
+60,before_60.jpg,after_60.jpg,False,high_new_dust,No net cleaning,48.3,64.73,28.33,34275,104825,67315,81585,288000,True,0.827,0.756,19.52,79.97,0.545,four_corners
+61,before_61.jpg,after_61.jpg,False,high_new_dust,No net cleaning,49.79,63.84,33.72,56642,86746,47492,97120,288000,True,0.812,0.746,26.29,78.35,0.426,four_corners_rot180
+62,before_62.jpg,after_62.jpg,False,high_new_dust,No net cleaning,52.02,79.0,34.38,21315,128509,39171,99005,288000,True,0.762,0.781,35.39,44.72,0.449,four_corners
+63,before_63.jpg,after_63.jpg,False,high_new_dust,1.02,54.1,53.55,15.85,47240,108570,86547,45643,288000,True,0.765,0.74,29.61,100.33,0.43,four_corners
+64,before_64.jpg,after_64.jpg,False,high_new_dust,No net cleaning,54.88,70.3,35.19,56939,101128,28589,101344,288000,True,0.84,0.787,38.65,33.75,0.535,four_corners_rot180
+65,before_65.jpg,after_65.jpg,False,high_new_dust,4.18,56.45,54.09,11.68,40416,122163,91797,33624,288000,True,0.835,0.682,44.37,71.36,0.681,four_corners
+66,before_66.jpg,after_66.jpg,False,high_new_dust,0.39,56.98,56.76,13.24,38755,125358,85766,38121,288000,True,0.841,0.766,55.01,63.75,0.589,four_corners
+67,before_67.jpg,after_67.jpg,False,high_new_dust,No net cleaning,52.41,58.28,31.82,74752,76192,45400,91656,288000,True,0.836,0.776,42.78,100.31,0.685,four_corners_rot180
+68,before_68.jpg,after_68.jpg,False,high_new_dust,6.08,61.48,57.75,20.95,71107,105966,50578,60349,288000,True,0.804,0.794,47.97,73.68,0.594,four_corners_rot270
+69,before_69.jpg,after_69.jpg,False,high_new_dust,No net cleaning,55.93,65.83,22.87,37359,123724,61063,65854,288000,True,0.832,0.801,46.05,32.88,0.685,four_corners
+7,before_7.jpg,after_7.jpg,True,ok,49.32,84.71,42.93,0.82,122672,121289,41691,2348,288000,True,0.703,0.789,11.83,133.72,0.256,four_corners
+70,before_70.jpg,after_70.jpg,False,uncertain_corners;high_new_dust,6.63,70.66,65.98,11.65,47053,156445,50936,33566,288000,True,0.802,0.584,27.19,47.74,0.38,four_corners
+71,before_71.jpg,after_71.jpg,False,high_new_dust,34.82,52.61,34.29,5.38,68241,83277,120992,15490,288000,True,0.713,0.601,80.21,53.89,0.494,four_corners
+72,before_72.jpg,after_72.jpg,False,high_new_dust,9.38,59.37,53.8,25.6,89773,81199,43288,73740,288000,True,0.809,0.792,107.2,58.22,0.602,four_corners_rot180
+73,before_73.jpg,after_73.jpg,False,high_new_dust,7.31,52.34,48.51,13.84,50887,99842,97409,39862,288000,True,0.83,0.789,123.33,139.73,0.745,four_corners
+74,before_74.jpg,after_74.jpg,False,high_new_dust,No net cleaning,46.36,53.14,20.52,39557,93961,95391,59091,288000,True,0.835,0.785,138.33,75.09,0.656,four_corners
+75,before_75.jpg,after_75.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned;high_new_dust,35.59,46.95,30.24,11.33,80759,54450,120158,32633,288000,True,0.816,0.589,146.1,2.13,0.022,four_corners_rot270
+76,before_76.jpg,after_76.jpg,False,high_new_dust,No net cleaning,48.05,61.27,35.65,64629,73769,46922,102680,288000,True,0.845,0.718,64.32,39.22,0.589,four_corners_rot180
+77,before_77.jpg,after_77.jpg,False,high_new_dust,No net cleaning,50.11,74.69,31.97,21269,123034,51630,92067,288000,True,0.826,0.611,97.14,26.94,0.673,four_corners
+78,before_78.jpg,after_78.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,56.67,82.78,37.67,33293,129925,16302,108480,288000,True,0.811,0.671,70.49,3.11,0.116,four_corners_rot180
+79,before_79.jpg,after_79.jpg,False,high_new_dust,0.03,65.62,65.59,16.03,46232,142743,52858,46167,288000,True,0.844,0.659,15.27,34.55,0.478,four_corners
+8,before_8.jpg,after_8.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned;high_new_dust,41.54,85.65,50.07,9.19,128927,117738,14874,26461,288000,True,0.593,0.828,4.57,203.16,0.149,four_corners_rot90
+80,before_80.jpg,after_80.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned;high_new_dust,No net cleaning,54.81,56.27,18.52,49113,108745,76815,53327,288000,True,0.828,0.532,13.7,2.95,0.09,four_corners
+81,before_81.jpg,after_81.jpg,False,too_blurry;high_new_dust,No net cleaning,49.02,56.93,35.0,78029,63159,46021,100791,288000,True,0.819,0.72,25.12,7.85,0.455,four_corners_rot180
+82,before_82.jpg,after_82.jpg,False,high_new_dust,No net cleaning,48.46,60.75,24.21,34332,105235,78700,69733,288000,True,0.794,0.623,31.19,13.05,0.567,four_corners
+83,before_83.jpg,after_83.jpg,False,too_blurry;high_new_dust,No net cleaning,58.96,81.89,29.6,19212,150605,32947,85236,288000,True,0.8,0.696,32.15,7.09,0.474,four_corners
+84,before_84.jpg,after_84.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,58.51,69.85,32.88,62050,106461,24791,94698,288000,True,0.806,0.72,40.53,4.0,0.106,four_corners_rot180
+85,before_85.jpg,after_85.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,57.72,79.84,36.94,42697,123537,15377,106389,288000,True,0.815,0.697,50.17,5.25,0.157,four_corners_rot180
+86,before_86.jpg,after_86.jpg,False,high_new_dust,No net cleaning,58.46,69.13,22.38,33727,134645,55171,64457,288000,True,0.814,0.671,51.13,18.03,0.683,four_corners
+87,before_87.jpg,after_87.jpg,False,high_new_dust,No net cleaning,57.59,79.0,36.42,43234,122623,17241,104902,288000,True,0.849,0.667,50.7,8.21,0.389,four_corners_rot180
+88,before_88.jpg,after_88.jpg,False,high_new_dust,No net cleaning,55.35,60.97,19.75,40674,118727,71733,56866,288000,True,0.837,0.676,11.65,22.99,0.677,four_corners
+89,before_89.jpg,after_89.jpg,False,too_blurry;high_new_dust,No net cleaning,58.14,71.04,23.48,30488,136969,52912,67631,288000,True,0.814,0.673,30.59,5.93,0.402,four_corners
+9,before_9.jpg,after_9.jpg,False,too_blurry;gridlines_misaligned,40.54,84.89,50.48,1.91,104597,139876,38034,5493,288000,True,0.683,0.778,3.04,121.68,0.13,four_corners
+90,before_90.jpg,after_90.jpg,False,too_blurry;high_new_dust,No net cleaning,57.69,72.35,34.87,58216,107941,21410,100433,288000,True,0.802,0.634,29.96,6.08,0.421,four_corners_rot180
+91,before_91.jpg,after_91.jpg,False,high_new_dust,No net cleaning,50.5,83.52,38.83,16740,128713,30724,111823,288000,True,0.839,0.724,26.67,12.39,0.6,four_corners
+92,before_92.jpg,after_92.jpg,False,high_new_dust,No net cleaning,58.78,74.06,25.81,30341,138955,44369,74335,288000,True,0.823,0.701,32.8,13.08,0.538,four_corners
+93,before_93.jpg,after_93.jpg,False,too_blurry;gridlines_misaligned;high_new_dust,No net cleaning,54.36,72.88,38.03,56205,100359,21897,109539,288000,True,0.838,0.731,40.39,4.23,0.195,four_corners_rot180
+94,before_94.jpg,after_94.jpg,False,gridlines_misaligned;high_new_dust,15.0,87.72,74.57,5.49,53708,198938,19543,15811,288000,True,0.786,0.706,15.69,11.57,0.383,four_corners
+95,before_95.jpg,after_95.jpg,False,too_blurry;uncertain_corners;gridlines_misaligned;high_new_dust,6.27,74.86,70.16,21.13,74387,141202,11548,60863,288000,True,0.797,0.579,24.11,4.12,0.201,four_corners_rot180
+96,before_96.jpg,after_96.jpg,True,ok,20.55,86.2,68.49,3.51,61136,187133,29621,10110,288000,True,0.81,0.665,10.22,8.81,0.507,four_corners
+97,before_97.jpg,after_97.jpg,False,too_blurry;high_new_dust,9.05,81.29,73.93,10.61,51754,182371,23317,30558,288000,True,0.801,0.641,6.93,20.17,0.305,four_corners
+98,before_98.jpg,after_98.jpg,False,too_blurry;high_new_dust,13.34,79.5,68.89,6.25,48562,180391,41035,18012,288000,True,0.818,0.677,7.13,14.61,0.379,four_corners
+99,before_99.jpg,after_99.jpg,False,too_blurry,26.62,87.13,63.93,3.68,77403,173531,26471,10595,288000,True,0.822,0.695,7.55,27.42,0.265,four_corners
